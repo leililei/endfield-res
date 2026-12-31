@@ -5,7 +5,6 @@
   "category_name_i18n": {
     "zh-CN": "角色"
   },
-  "count": 37,
   "items": [
     {
       "id": "chr_0002_endminm",
@@ -26,7 +25,8 @@
         "th-TH": "Endministrator",
         "vi-VN": "Endministrator"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0002_endminm.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0002_endminm.png",
+      "attributes": {}
     },
     {
       "id": "chr_0003_endminf",
@@ -47,7 +47,8 @@
         "th-TH": "Endministrator",
         "vi-VN": "Endministrator"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0003_endminf.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0003_endminf.png",
+      "attributes": {}
     },
     {
       "id": "chr_0004_pelica",
@@ -68,7 +69,8 @@
         "th-TH": "เพอ​ริ​กา",
         "vi-VN": "Perlica"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png",
+      "attributes": {}
     },
     {
       "id": "chr_0005_chen",
@@ -89,7 +91,8 @@
         "th-TH": "เฉิน​ เชียน​ยู",
         "vi-VN": "Chen Qianyu"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0005_chen.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0005_chen.png",
+      "attributes": {}
     },
     {
       "id": "chr_0006_wolfgd",
@@ -110,7 +113,8 @@
         "th-TH": "วู​ล์​ฟ​การ์ด",
         "vi-VN": "Wulfgard"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0006_wolfgd.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0006_wolfgd.png",
+      "attributes": {}
     },
     {
       "id": "chr_0007_ikut",
@@ -131,7 +135,8 @@
         "th-TH": "อาร์ค​ไลท์",
         "vi-VN": "Arclight"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png",
+      "attributes": {}
     },
     {
       "id": "chr_0009_azrila",
@@ -152,7 +157,8 @@
         "th-TH": "เอ็ม​เบอร์",
         "vi-VN": "Ember"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0009_azrila.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0009_azrila.png",
+      "attributes": {}
     },
     {
       "id": "chr_0011_seraph",
@@ -173,7 +179,8 @@
         "th-TH": "ไซ​ฮี",
         "vi-VN": "Xaihi"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0011_seraph.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0011_seraph.png",
+      "attributes": {}
     },
     {
       "id": "chr_0012_avywen",
@@ -194,7 +201,8 @@
         "th-TH": "เอ​วิ​เวน​นา",
         "vi-VN": "Avywenna"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0012_avywen.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0012_avywen.png",
+      "attributes": {}
     },
     {
       "id": "chr_0013_aglina",
@@ -215,7 +223,8 @@
         "th-TH": "กิล​เบอร์​ตา",
         "vi-VN": "Gilberta"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png",
+      "attributes": {}
     },
     {
       "id": "chr_0014_aurora",
@@ -236,7 +245,8 @@
         "th-TH": "ส​โน​ว์​ไชน์",
         "vi-VN": "Snowshine"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0014_aurora.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0014_aurora.png",
+      "attributes": {}
     },
     {
       "id": "chr_0015_lifeng",
@@ -257,7 +267,8 @@
         "th-TH": "หลี​เ​ฟิง",
         "vi-VN": "Lifeng"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0015_lifeng.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0015_lifeng.png",
+      "attributes": {}
     },
     {
       "id": "chr_0016_laevat",
@@ -278,7 +289,8 @@
         "th-TH": "ลาวา​เทน",
         "vi-VN": "Laevatain"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0016_laevat.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0016_laevat.png",
+      "attributes": {}
     },
     {
       "id": "chr_0017_yvonne",
@@ -299,7 +311,8 @@
         "th-TH": "อี​วอน",
         "vi-VN": "Yvonne"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0017_yvonne.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0017_yvonne.png",
+      "attributes": {}
     },
     {
       "id": "chr_0018_dapan",
@@ -320,7 +333,8 @@
         "th-TH": "ต้า​ปัน",
         "vi-VN": "Da Pan"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0018_dapan.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0018_dapan.png",
+      "attributes": {}
     },
     {
       "id": "chr_0019_karin",
@@ -341,7 +355,8 @@
         "th-TH": "อา​เค​คู​ริ",
         "vi-VN": "Akekuri"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png",
+      "attributes": {}
     },
     {
       "id": "chr_0020_meurs",
@@ -362,7 +377,8 @@
         "th-TH": "แคท​เชอร์",
         "vi-VN": "Catcher"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png",
+      "attributes": {}
     },
     {
       "id": "chr_0021_whiten",
@@ -383,7 +399,8 @@
         "th-TH": "เอส​เต​ญ่า",
         "vi-VN": "Estella"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png",
+      "attributes": {}
     },
     {
       "id": "chr_0022_bounda",
@@ -404,7 +421,8 @@
         "th-TH": "ฟลู​โอ​ไรต์",
         "vi-VN": "Fluorite"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png",
+      "attributes": {}
     },
     {
       "id": "chr_0023_antal",
@@ -425,7 +443,8 @@
         "th-TH": "แอน​ทาล",
         "vi-VN": "Antal"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0023_antal.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0023_antal.png",
+      "attributes": {}
     },
     {
       "id": "chr_0024_deepfin",
@@ -446,7 +465,8 @@
         "th-TH": "อา​เลช",
         "vi-VN": "Alesh"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0024_deepfin.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0024_deepfin.png",
+      "attributes": {}
     },
     {
       "id": "chr_0025_ardelia",
@@ -467,7 +487,8 @@
         "th-TH": "อาร์​เด​เลีย",
         "vi-VN": "Ardelia"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0025_ardelia.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0025_ardelia.png",
+      "attributes": {}
     },
     {
       "id": "chr_0026_lastrite",
@@ -488,7 +509,8 @@
         "th-TH": "ลาส​ท์​ไรท์",
         "vi-VN": "Last Rite"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0026_lastrite.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0026_lastrite.png",
+      "attributes": {}
     },
     {
       "id": "chr_0027_tangtang",
@@ -509,7 +531,8 @@
         "th-TH": "ถัง​ถัง",
         "vi-VN": "Tangtang"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0027_tangtang.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0027_tangtang.png",
+      "attributes": {}
     },
     {
       "id": "chr_0028_wulfa",
@@ -530,7 +553,8 @@
         "th-TH": "รอส​ซี",
         "vi-VN": "Rossi"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0028_wulfa.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0028_wulfa.png",
+      "attributes": {}
     },
     {
       "id": "chr_0029_pograni",
@@ -551,7 +575,8 @@
         "th-TH": "Pogranichnik",
         "vi-VN": "Pogranichnik"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0029_pograni.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0029_pograni.png",
+      "attributes": {}
     },
     {
       "id": "chr_0030_zhuangfy",
@@ -572,7 +597,8 @@
         "th-TH": "จวง​ฟาง​อี้",
         "vi-VN": "Zhuang Fangyi"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0030_zhuangfy.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0030_zhuangfy.png",
+      "attributes": {}
     },
     {
       "id": "chr_0031_mifu",
@@ -593,7 +619,8 @@
         "th-TH": "หมี่​ฟู่",
         "vi-VN": "Mi Fu"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0031_mifu.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0031_mifu.png",
+      "attributes": {}
     },
     {
       "id": "chr_0032_lizhiyan",
@@ -614,7 +641,8 @@
         "th-TH": "ปริศนา",
         "vi-VN": "Arcane"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png",
+      "attributes": {}
     },
     {
       "id": "chr_0033_camille",
@@ -635,7 +663,8 @@
         "th-TH": "คา​มิลล์",
         "vi-VN": "Camille"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0033_camille.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0033_camille.png",
+      "attributes": {}
     },
     {
       "id": "chr_0034_typhoea",
@@ -656,7 +685,8 @@
         "th-TH": "ไท​ฟี​อุส",
         "vi-VN": "Typhoeus"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0034_typhoea.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0034_typhoea.png",
+      "attributes": {}
     },
     {
       "id": "chr_0035_liino",
@@ -677,7 +707,8 @@
         "th-TH": "หลี​นั่​ว",
         "vi-VN": "Liino"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0035_liino.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0035_liino.png",
+      "attributes": {}
     },
     {
       "id": "chr_0036_jsspsi",
@@ -698,7 +729,8 @@
         "th-TH": "ซือ",
         "vi-VN": "Si"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0036_jsspsi.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0036_jsspsi.png",
+      "attributes": {}
     },
     {
       "id": "chr_0037_minghe",
@@ -719,7 +751,8 @@
         "th-TH": "อาร์​เจน​ท์​ โฟลว์",
         "vi-VN": "Argent Flow"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0037_minghe.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0037_minghe.png",
+      "attributes": {}
     },
     {
       "id": "chr_0038_purrche",
@@ -740,7 +773,8 @@
         "th-TH": "เพอร์​ซี​น่า",
         "vi-VN": "Purrchena"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0038_purrche.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0038_purrche.png",
+      "attributes": {}
     },
     {
       "id": "chr_0039_mimino",
@@ -761,7 +795,8 @@
         "th-TH": "มิ​มิ​โน",
         "vi-VN": "Mimino"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0039_mimino.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0039_mimino.png",
+      "attributes": {}
     },
     {
       "id": "chr_0040_sweetpie",
@@ -782,7 +817,8 @@
         "th-TH": "เค​ย์",
         "vi-VN": "Kay"
       },
-      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0040_sweetpie.png"
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0040_sweetpie.png",
+      "attributes": {}
     }
   ]
 }

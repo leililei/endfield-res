@@ -24,5 +24,6 @@
     "type": "image",
     "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0020_meurs.png",
     "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png"
-  }
+  },
+  "attributes": {}
 }

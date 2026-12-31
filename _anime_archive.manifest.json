@@ -22,14 +22,13 @@
     "vi-VN"
   ],
   "base_uri": "./",
-  "updated_at": "2026-12-31T03:08:01.233Z",
+  "updated_at": "2026-12-31T03:20:12.178Z",
   "shards": [
     {
       "category": "character",
       "category_name_i18n": {
         "zh-CN": "角色"
-      },
-      "count": 37
+      }
     }
   ]
 }

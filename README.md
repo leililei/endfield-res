@@ -65,5 +65,5 @@ node _anime_archive.build.mjs --check
 ```
 
 第一条命令更新元数据、角色分片与逐条详情；`--check` 只校验文件是否最新，不写入，可用于 CI。
-`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，分片带有 `category`、`category_name_i18n` 和 `count`；分片与条目固定从 `_anime_archive/` 下按约定路径加载。
+`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，分片带有 `category`、`category_name_i18n`，条目摘要带 `attributes`；分片与条目固定从 `_anime_archive/` 下按约定路径加载。
 根目录的 `.nojekyll` 让 GitHub Pages 原样发布这些静态文件。

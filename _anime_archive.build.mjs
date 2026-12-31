@@ -141,6 +141,7 @@ function buildCharacterShard() {
       links: [],
       name_i18n: nameI18n,
       asset: { type: 'image', uri: rel, thumbnail_uri: thumbnailUri },
+      attributes: {},
     };
   });
 
@@ -156,13 +157,13 @@ function buildCharacterShard() {
     category: CATEGORY,
     name_i18n: item.name_i18n,
     thumbnail_uri: item.asset.thumbnail_uri,
+    attributes: item.attributes,
   }));
   const shard = {
     schema_version: SCHEMA_VERSION,
     game_id: GAME_ID,
     category: CATEGORY,
     category_name_i18n: CATEGORY_NAME_I18N,
-    count: items.length,
     items,
   };
   return { shard, details, locales: localizationTables.map((table) => table.locale) };
@@ -186,7 +187,6 @@ try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catc
 const shardEntry = {
   category: CATEGORY,
   category_name_i18n: CATEGORY_NAME_I18N,
-  count: shard.count,
 };
 const manifestWithoutTime = {
   schema_version: SCHEMA_VERSION,
@@ -236,7 +236,7 @@ if (checkOnly) {
     console.error('Stale generated files: ' + staleReasons.slice(0, 20).join(', ') + (staleReasons.length > 20 ? `, … ${staleReasons.length} total` : ''));
     process.exit(1);
   }
-  console.log(`OK: ${MANIFEST_REL}, ${SHARD_REL} and ${expectedItemFiles.size} item files are up to date (${shard.count} character resources, ${locales.length} locales).`);
+  console.log(`OK: ${MANIFEST_REL}, ${SHARD_REL} and ${expectedItemFiles.size} item files are up to date (${details.length} character resources, ${locales.length} locales).`);
   process.exit(0);
 }
 
@@ -250,4 +250,4 @@ for (const { rel, text } of targets) {
   }
 }
 for (const rel of staleItemFiles) fs.unlinkSync(path.join(repoRoot, rel));
-console.log(`wrote ${wrote} files (${details.length} items, 1 shard, 1 metadata); ${shard.count} character resources, ${locales.length} locales; removed ${staleItemFiles.length} stale item files; metadata updated_at=${updatedAt}`);
+console.log(`wrote ${wrote} files (${details.length} items, 1 shard, 1 metadata); ${details.length} character resources, ${locales.length} locales; removed ${staleItemFiles.length} stale item files; metadata updated_at=${updatedAt}`);

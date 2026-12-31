@@ -24,5 +24,6 @@
     "type": "image",
     "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0032_lizhiyan.png",
     "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png"
-  }
+  },
+  "attributes": {}
 }
