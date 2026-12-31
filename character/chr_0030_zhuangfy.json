@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0030_zhuangfy",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Zhuang Fangyi",
+    "zh-CN": "庄方宜",
+    "de-DE": "Zhuang Fangyi",
+    "en-US": "Zhuang Fangyi",
+    "fr-FR": "Zhuang Fangyi",
+    "id-ID": "Zhuang Fangyi",
+    "it-IT": "Zhuang Fangyi",
+    "ja-JP": "ゾアン・ファンイ",
+    "ko-KR": "장방이",
+    "es-MX": "Zhuang Fangyi",
+    "ru-RU": "Чжуан Фанъи",
+    "zh-TW": "莊方宜",
+    "th-TH": "จวง​ฟาง​อี้",
+    "vi-VN": "Zhuang Fangyi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0030_zhuangfy.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0030_zhuangfy.png"
+  }
+}

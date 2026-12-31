@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0031_mifu",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Mi Fu",
+    "zh-CN": "弭弗",
+    "de-DE": "Mi Fu",
+    "en-US": "Mi Fu",
+    "fr-FR": "Mi Fu",
+    "id-ID": "Mi Fu",
+    "it-IT": "Mi Fu",
+    "ja-JP": "ミ・フ",
+    "ko-KR": "미브",
+    "es-MX": "Mi Fu",
+    "ru-RU": "Ми Фу",
+    "zh-TW": "弭弗",
+    "th-TH": "หมี่​ฟู่",
+    "vi-VN": "Mi Fu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0031_mifu.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0031_mifu.png"
+  }
+}

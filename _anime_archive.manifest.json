@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "game_name_i18n": {
+    "zh-CN": "明日方舟：终末地",
+    "en-US": "Arknights: Endfield"
+  },
+  "locales": [
+    "pt-BR",
+    "zh-CN",
+    "de-DE",
+    "en-US",
+    "fr-FR",
+    "id-ID",
+    "it-IT",
+    "ja-JP",
+    "ko-KR",
+    "es-MX",
+    "ru-RU",
+    "zh-TW",
+    "th-TH",
+    "vi-VN"
+  ],
+  "base_uri": "./",
+  "updated_at": "2026-12-31T02:46:41.074Z",
+  "shards": [
+    {
+      "category": "character",
+      "category_name_i18n": {
+        "zh-CN": "角色"
+      },
+      "uri": "_anime_archive/character/_index.json",
+      "count": 37
+    }
+  ]
+}

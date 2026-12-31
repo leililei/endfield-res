@@ -30,8 +30,7 @@
 
 ## 发布索引
 
-根目录的 `manifest.json` 是给 GitHub Pages 聚合站读取的入口；`data/resources/` 是按分类
-拆分的资源分片。当前只发布角色分片 `data/resources/character.json`，共 37 条角色记录。
+根目录的 `_anime_archive.manifest.json` 是给 GitHub Pages 聚合站读取的元数据入口；`_anime_archive/character/_index.json` 是角色分片摘要，`character/<id>.json` 是逐条详情，共 37 条角色记录。
 
 角色分片由仓库内已有的数据生成，不依赖仓库外的临时文件：
 
@@ -57,14 +56,14 @@
 14 个语言：`BR、CN、DE、EN、FR、ID、IT、JP、KR、MX、RU、TC、TH、VN`，输出时转换成对应的
 BCP 47 语言标签。以后新增 `I18nTextTable_<后缀>.json` 会被脚本自动发现。
 
-生成脚本为 `scripts/build-manifest.mjs`，需要 Node.js（已在 Node.js 26 上验证）。修改角色表
+生成脚本为 `_anime_archive.build.mjs`，需要 Node.js（已在 Node.js 26 上验证）。修改角色表
 或增删立绘后，在仓库根目录运行：
 
 ```powershell
-node scripts/build-manifest.mjs
-node scripts/build-manifest.mjs --check
+node _anime_archive.build.mjs
+node _anime_archive.build.mjs --check
 ```
 
-第一条命令更新角色分片和 `manifest.json`；`--check` 只校验文件是否最新，不写入，可用于 CI。
-`manifest.json` 中每个分片带有 `category`、`category_name_i18n`、`url` 和 `count`。
+第一条命令更新元数据、角色分片与逐条详情；`--check` 只校验文件是否最新，不写入，可用于 CI。
+`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，分片带有 `category`、`category_name_i18n`、`uri` 和 `count`。
 根目录的 `.nojekyll` 让 GitHub Pages 原样发布这些静态文件。

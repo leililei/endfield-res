@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0026_lastrite",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Last Rite",
+    "zh-CN": "别礼",
+    "de-DE": "Last Rite",
+    "en-US": "Last Rite",
+    "fr-FR": "Last Rite",
+    "id-ID": "Last Rite",
+    "it-IT": "Last Rite",
+    "ja-JP": "ラストライト",
+    "ko-KR": "라스트 라이트",
+    "es-MX": "Last Rite",
+    "ru-RU": "Панихида",
+    "zh-TW": "別禮",
+    "th-TH": "ลาส​ท์​ไรท์",
+    "vi-VN": "Last Rite"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0026_lastrite.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0026_lastrite.png"
+  }
+}

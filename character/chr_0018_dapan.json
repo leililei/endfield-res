@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0018_dapan",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Da Pan",
+    "zh-CN": "大潘",
+    "de-DE": "Da Pan",
+    "en-US": "Da Pan",
+    "fr-FR": "Da Pan",
+    "id-ID": "Da Pan",
+    "it-IT": "Da Pan",
+    "ja-JP": "ダパン",
+    "ko-KR": "판",
+    "es-MX": "Da pan",
+    "ru-RU": "Да Пан",
+    "zh-TW": "大潘",
+    "th-TH": "ต้า​ปัน",
+    "vi-VN": "Da Pan"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0018_dapan.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0018_dapan.png"
+  }
+}

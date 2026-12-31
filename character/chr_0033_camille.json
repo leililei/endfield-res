@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0033_camille",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Camille",
+    "zh-CN": "卡缪",
+    "de-DE": "Camille",
+    "en-US": "Camille",
+    "fr-FR": "Camille",
+    "id-ID": "Camille",
+    "it-IT": "Camille",
+    "ja-JP": "カミーユ",
+    "ko-KR": "카뮤",
+    "es-MX": "Camille",
+    "ru-RU": "Камиль",
+    "zh-TW": "卡繆",
+    "th-TH": "คา​มิลล์",
+    "vi-VN": "Camille"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0033_camille.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0033_camille.png"
+  }
+}

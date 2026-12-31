@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0002_endminm",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Endministrator",
+    "zh-CN": "管理员",
+    "de-DE": "Endministrator",
+    "en-US": "Endministrator",
+    "fr-FR": "Endministrator",
+    "id-ID": "Endministrator",
+    "it-IT": "Endministrator",
+    "ja-JP": "管理人",
+    "ko-KR": "관리자",
+    "es-MX": "Endministrator",
+    "ru-RU": "Эндминистратор",
+    "zh-TW": "管理員",
+    "th-TH": "Endministrator",
+    "vi-VN": "Endministrator"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0002_endminm.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0002_endminm.png"
+  }
+}

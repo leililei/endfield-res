@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0024_deepfin",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Alesh",
+    "zh-CN": "阿列什",
+    "de-DE": "Alesh",
+    "en-US": "Alesh",
+    "fr-FR": "Alesh",
+    "id-ID": "Alesh",
+    "it-IT": "Alesh",
+    "ja-JP": "アレッシュ",
+    "ko-KR": "알레쉬",
+    "es-MX": "Alesh",
+    "ru-RU": "Алеш",
+    "zh-TW": "阿列什",
+    "th-TH": "อา​เลช",
+    "vi-VN": "Alesh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0024_deepfin.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0024_deepfin.png"
+  }
+}

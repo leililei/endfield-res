@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0012_avywen",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Avywenna",
+    "zh-CN": "艾维文娜",
+    "de-DE": "Avywenna",
+    "en-US": "Avywenna",
+    "fr-FR": "Avywenna",
+    "id-ID": "Avywenna",
+    "it-IT": "Avywenna",
+    "ja-JP": "アイビーエナ",
+    "ko-KR": "아비웨나",
+    "es-MX": "Avywenna",
+    "ru-RU": "Авивенна",
+    "zh-TW": "艾維文娜",
+    "th-TH": "เอ​วิ​เวน​นา",
+    "vi-VN": "Avywenna"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0012_avywen.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0012_avywen.png"
+  }
+}

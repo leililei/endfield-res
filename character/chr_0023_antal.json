@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0023_antal",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Antal",
+    "zh-CN": "安塔尔",
+    "de-DE": "Antal",
+    "en-US": "Antal",
+    "fr-FR": "Antal",
+    "id-ID": "Antal",
+    "it-IT": "Antal",
+    "ja-JP": "アンタル",
+    "ko-KR": "안탈",
+    "es-MX": "Antal",
+    "ru-RU": "Антал",
+    "zh-TW": "安塔爾",
+    "th-TH": "แอน​ทาล",
+    "vi-VN": "Antal"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0023_antal.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0023_antal.png"
+  }
+}

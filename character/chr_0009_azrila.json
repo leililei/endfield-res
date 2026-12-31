@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0009_azrila",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Ember",
+    "zh-CN": "余烬",
+    "de-DE": "Ember",
+    "en-US": "Ember",
+    "fr-FR": "Ember",
+    "id-ID": "Ember",
+    "it-IT": "Ember",
+    "ja-JP": "エンバー",
+    "ko-KR": "엠버",
+    "es-MX": "Ember",
+    "ru-RU": "Эмбер",
+    "zh-TW": "餘燼",
+    "th-TH": "เอ็ม​เบอร์",
+    "vi-VN": "Ember"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0009_azrila.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0009_azrila.png"
+  }
+}

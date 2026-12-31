@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0006_wolfgd",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Wulfgard",
+    "zh-CN": "狼卫",
+    "de-DE": "Wulfgard",
+    "en-US": "Wulfgard",
+    "fr-FR": "Wulfgard",
+    "id-ID": "Wulfgard",
+    "it-IT": "Wulfgard",
+    "ja-JP": "ウルフガード",
+    "ko-KR": "울프가드",
+    "es-MX": "Wulfgard",
+    "ru-RU": "Вулфгард",
+    "zh-TW": "狼衛",
+    "th-TH": "วู​ล์​ฟ​การ์ด",
+    "vi-VN": "Wulfgard"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0006_wolfgd.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0006_wolfgd.png"
+  }
+}

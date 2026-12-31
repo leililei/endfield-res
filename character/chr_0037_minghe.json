@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0037_minghe",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Argent Flow",
+    "zh-CN": "明河",
+    "de-DE": "Silberfluss",
+    "en-US": "Argent Flow",
+    "fr-FR": "Flux d'argent",
+    "id-ID": "Argent Flow",
+    "it-IT": "Flusso argentato",
+    "ja-JP": "ミンホ",
+    "ko-KR": "명하",
+    "es-MX": "Argent Flow",
+    "ru-RU": "Серебристый Поток",
+    "zh-TW": "明河",
+    "th-TH": "อาร์​เจน​ท์​ โฟลว์",
+    "vi-VN": "Argent Flow"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0037_minghe.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0037_minghe.png"
+  }
+}

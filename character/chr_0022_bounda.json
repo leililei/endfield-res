@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0022_bounda",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Fluorite",
+    "zh-CN": "萤石",
+    "de-DE": "Fluorite",
+    "en-US": "Fluorite",
+    "fr-FR": "Fluorite",
+    "id-ID": "Fluorite",
+    "it-IT": "Fluorite",
+    "ja-JP": "フローライト",
+    "ko-KR": "플루라이트",
+    "es-MX": "Fluorite",
+    "ru-RU": "Флюорит",
+    "zh-TW": "螢石",
+    "th-TH": "ฟลู​โอ​ไรต์",
+    "vi-VN": "Fluorite"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0022_bounda.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png"
+  }
+}

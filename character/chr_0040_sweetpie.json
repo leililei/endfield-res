@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0040_sweetpie",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Kay",
+    "zh-CN": "小刻",
+    "de-DE": "Kay",
+    "en-US": "Kay",
+    "fr-FR": "Kay",
+    "id-ID": "Kay",
+    "it-IT": "Kay",
+    "ja-JP": "ケーちゃん",
+    "ko-KR": "케르",
+    "es-MX": "Kay",
+    "ru-RU": "Кей",
+    "zh-TW": "小刻",
+    "th-TH": "เค​ย์",
+    "vi-VN": "Kay"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0040_sweetpie.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0040_sweetpie.png"
+  }
+}

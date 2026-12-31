@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0036_jsspsi",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Si",
+    "zh-CN": "祀",
+    "de-DE": "Si",
+    "en-US": "Si",
+    "fr-FR": "Si",
+    "id-ID": "Si",
+    "it-IT": "Si",
+    "ja-JP": "スー",
+    "ko-KR": "사",
+    "es-MX": "Si",
+    "ru-RU": "Си",
+    "zh-TW": "祀",
+    "th-TH": "ซือ",
+    "vi-VN": "Si"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0036_jsspsi.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0036_jsspsi.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0028_wulfa",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Rossi",
+    "zh-CN": "洛茜",
+    "de-DE": "Rossi",
+    "en-US": "Rossi",
+    "fr-FR": "Rossi",
+    "id-ID": "Rossi",
+    "it-IT": "Rossi",
+    "ja-JP": "ロッシ",
+    "ko-KR": "로시",
+    "es-MX": "Rossi",
+    "ru-RU": "Росси",
+    "zh-TW": "洛西",
+    "th-TH": "รอส​ซี",
+    "vi-VN": "Rossi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0028_wulfa.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0028_wulfa.png"
+  }
+}

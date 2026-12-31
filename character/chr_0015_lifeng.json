@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0015_lifeng",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Lifeng",
+    "zh-CN": "黎风",
+    "de-DE": "Lifeng",
+    "en-US": "Lifeng",
+    "fr-FR": "Lifeng",
+    "id-ID": "Lifeng",
+    "it-IT": "Lifeng",
+    "ja-JP": "リーフォン",
+    "ko-KR": "여풍",
+    "es-MX": "Lifeng",
+    "ru-RU": "Лифэн",
+    "zh-TW": "黎風",
+    "th-TH": "หลี​เ​ฟิง",
+    "vi-VN": "Lifeng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0015_lifeng.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0015_lifeng.png"
+  }
+}

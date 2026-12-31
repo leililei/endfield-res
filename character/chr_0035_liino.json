@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0035_liino",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Liino",
+    "zh-CN": "梨诺",
+    "de-DE": "Liino",
+    "en-US": "Liino",
+    "fr-FR": "Liino",
+    "id-ID": "Liino",
+    "it-IT": "Liino",
+    "ja-JP": "リーノ",
+    "ko-KR": "리노",
+    "es-MX": "Liino",
+    "ru-RU": "Лиино",
+    "zh-TW": "梨諾",
+    "th-TH": "หลี​นั่​ว",
+    "vi-VN": "Liino"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0035_liino.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0035_liino.png"
+  }
+}

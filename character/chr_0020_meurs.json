@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0020_meurs",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Catcher",
+    "zh-CN": "卡契尔",
+    "de-DE": "Catcher",
+    "en-US": "Catcher",
+    "fr-FR": "Catcher",
+    "id-ID": "Catcher",
+    "it-IT": "Catcher",
+    "ja-JP": "キャッチャー",
+    "ko-KR": "카치르",
+    "es-MX": "Catcher",
+    "ru-RU": "Кэтчер",
+    "zh-TW": "卡契爾",
+    "th-TH": "แคท​เชอร์",
+    "vi-VN": "Catcher"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0020_meurs.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png"
+  }
+}

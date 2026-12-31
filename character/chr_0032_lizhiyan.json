@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0032_lizhiyan",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Arcane",
+    "zh-CN": "诀",
+    "de-DE": "Arkan",
+    "en-US": "Arcane",
+    "fr-FR": "Arcane",
+    "id-ID": "Arcane",
+    "it-IT": "Arcana",
+    "ja-JP": "オクギ",
+    "ko-KR": "결",
+    "es-MX": "Arcane",
+    "ru-RU": "Премудрость",
+    "zh-TW": "訣",
+    "th-TH": "ปริศนา",
+    "vi-VN": "Arcane"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0032_lizhiyan.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0011_seraph",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Xaihi",
+    "zh-CN": "赛希",
+    "de-DE": "Xaihi",
+    "en-US": "Xaihi",
+    "fr-FR": "Xaihi",
+    "id-ID": "Xaihi",
+    "it-IT": "Xaihi",
+    "ja-JP": "ザイヒ",
+    "ko-KR": "자이히",
+    "es-MX": "Xaihi",
+    "ru-RU": "Сайхи",
+    "zh-TW": "賽希",
+    "th-TH": "ไซ​ฮี",
+    "vi-VN": "Xaihi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0011_seraph.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0011_seraph.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0025_ardelia",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Ardelia",
+    "zh-CN": "艾尔黛拉",
+    "de-DE": "Ardelia",
+    "en-US": "Ardelia",
+    "fr-FR": "Ardelia",
+    "id-ID": "Ardelia",
+    "it-IT": "Ardelia",
+    "ja-JP": "アルデリア",
+    "ko-KR": "아델리아",
+    "es-MX": "Ardelia",
+    "ru-RU": "Арделия",
+    "zh-TW": "艾爾黛拉",
+    "th-TH": "อาร์​เด​เลีย",
+    "vi-VN": "Ardelia"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0025_ardelia.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0025_ardelia.png"
+  }
+}

@@ -1,8 +1,12 @@
 #!/usr/bin/env node
-// Builds the character resource shard and the game manifest for GitHub Pages.
+// Builds the three-level character resource manifest for GitHub Pages:
+//   _anime_archive.manifest.json                    metadata
+//   _anime_archive/character/_index.json            shard summaries
+//   character/<encodeURIComponent(id)>.json         item details
+//
 // Usage:
-//   node scripts/build-manifest.mjs          # write/update manifest.json and the character shard
-//   node scripts/build-manifest.mjs --check  # exit 1 if generated files are stale; write nothing
+//   node _anime_archive.build.mjs          # write/update metadata, shard and item files
+//   node _anime_archive.build.mjs --check  # exit 1 if generated files are stale; write nothing
 //
 // Data sources (all inside this repository):
 //   table/CharacterTable.json            role id -> name reference
@@ -14,7 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const repoRoot = path.dirname(fileURLToPath(import.meta.url));
 const checkOnly = process.argv.includes('--check');
 
 const SCHEMA_VERSION = 1;
@@ -24,8 +28,10 @@ const CATEGORY = 'character';
 const CATEGORY_NAME_I18N = { 'zh-CN': '角色' };
 const SPRITES_DIR = 'assets/beyond/dynamicassets/gameplay/ui/sprites';
 const PORTRAIT_DIR = `${SPRITES_DIR}/characterportrait`;
-const SHARD_REL = 'data/resources/character.json';
-const MANIFEST_REL = 'manifest.json';
+const SHARD_DIR = '_anime_archive';
+const SHARD_REL = `${SHARD_DIR}/${CATEGORY}/_index.json`;
+const MANIFEST_REL = '_anime_archive.manifest.json';
+const itemRel = (id) => `${CATEGORY}/${id}.json`;
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 // The character thumbnail is the 152x212 charicon variant.
 const CHARICON_DIR = `${SPRITES_DIR}/charicon`;
@@ -81,6 +87,16 @@ function readPngSize(relativePath) {
   if (!width || !height) throw new Error('Invalid PNG size: ' + relativePath);
   return { width, height };
 }
+function stableJson(value) {
+  return JSON.stringify(value, null, 2) + '\n';
+}
+function listJsonFiles(relativeDir) {
+  const dir = path.join(repoRoot, relativeDir);
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+    .map((entry) => `${relativeDir}/${entry.name}`);
+}
 
 function buildCharacterShard() {
   const characters = readRepoJson('table/CharacterTable.json', true);
@@ -91,7 +107,7 @@ function buildCharacterShard() {
     .filter((name) => name.toLowerCase().endsWith('.png'))
     .sort((a, b) => a.localeCompare(b, 'en'));
 
-  const items = files.map((file) => {
+  const details = files.map((file) => {
     const id = path.basename(file, path.extname(file));
     const abs = path.join(portraitDir, file);
     const stat = fs.statSync(abs);
@@ -118,8 +134,10 @@ function buildCharacterShard() {
     if (thumbnailSize.width !== 152 || thumbnailSize.height !== 212)
       throw new Error(`Unexpected charicon size for ${id}: ${thumbnailSize.width}x${thumbnailSize.height}`);
     return {
-      id,
+      schema_version: SCHEMA_VERSION,
+      game_id: GAME_ID,
       category: CATEGORY,
+      id,
       links: [],
       name_i18n: nameI18n,
       asset: { type: 'image', uri: rel, thumbnail_uri: thumbnailUri },
@@ -127,13 +145,19 @@ function buildCharacterShard() {
   });
 
   const ids = new Set();
-  for (const item of items) {
+  for (const item of details) {
     if (ids.has(item.id)) throw new Error('Duplicate id: ' + item.id);
     ids.add(item.id);
   }
-  if (items.length === 0) throw new Error('No character portraits found: ' + PORTRAIT_DIR);
+  if (details.length === 0) throw new Error('No character portraits found: ' + PORTRAIT_DIR);
 
-  return {
+  const items = details.map((item) => ({
+    id: item.id,
+    category: CATEGORY,
+    name_i18n: item.name_i18n,
+    thumbnail_uri: item.asset.thumbnail_uri,
+  }));
+  const shard = {
     schema_version: SCHEMA_VERSION,
     game_id: GAME_ID,
     category: CATEGORY,
@@ -141,20 +165,20 @@ function buildCharacterShard() {
     count: items.length,
     items,
   };
+  return { shard, details, locales: localizationTables.map((table) => table.locale) };
 }
 
-function stableJson(value) {
-  return JSON.stringify(value, null, 2) + '\n';
+const { shard, details, locales } = buildCharacterShard();
+const contentTargets = [];
+const expectedItemFiles = new Set();
+contentTargets.push({ rel: SHARD_REL, text: stableJson(shard) });
+for (const detail of details) {
+  const rel = itemRel(detail.id);
+  expectedItemFiles.add(rel);
+  contentTargets.push({ rel, text: stableJson(detail) });
 }
 
-const shardAbs = path.join(repoRoot, SHARD_REL);
-const oldShardText = fs.existsSync(shardAbs) ? fs.readFileSync(shardAbs, 'utf8') : '';
-let oldShard = null;
-try { oldShard = oldShardText ? JSON.parse(oldShardText) : null; } catch { oldShard = null; }
-const shard = buildCharacterShard();
-const shardText = stableJson(shard);
-const manifestRel = MANIFEST_REL;
-const manifestAbs = path.join(repoRoot, manifestRel);
+const manifestAbs = path.join(repoRoot, MANIFEST_REL);
 const oldManifestText = fs.existsSync(manifestAbs) ? fs.readFileSync(manifestAbs, 'utf8') : '';
 let oldManifest = null;
 try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catch { oldManifest = null; }
@@ -162,39 +186,45 @@ try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catc
 const shardEntry = {
   category: CATEGORY,
   category_name_i18n: CATEGORY_NAME_I18N,
-  url: SHARD_REL,
+  uri: SHARD_REL,
   count: shard.count,
 };
 const manifestWithoutTime = {
   schema_version: SCHEMA_VERSION,
   game_id: GAME_ID,
   game_name_i18n: GAME_NAME_I18N,
+  locales,
+  base_uri: './',
   shards: [shardEntry],
 };
 const oldWithoutTime = oldManifest
   ? (({ updated_at, ...rest }) => rest)(oldManifest)
   : null;
+const staleItemFiles = listJsonFiles(CATEGORY).filter((rel) => !expectedItemFiles.has(rel));
+const contentUnchanged = staleItemFiles.length === 0 && contentTargets.every(({ rel, text }) =>
+  fs.existsSync(path.join(repoRoot, rel)) &&
+  fs.readFileSync(path.join(repoRoot, rel), 'utf8') === text);
 const unchangedSinceLastRun = oldManifest && oldManifest.updated_at &&
   JSON.stringify(oldWithoutTime) === JSON.stringify(manifestWithoutTime) &&
   oldManifestText.trimEnd() === stableJson(oldManifest).trimEnd() &&
-  oldShardText === shardText;
+  contentUnchanged;
 const updatedAt = unchangedSinceLastRun
   ? oldManifest.updated_at
   : (process.env.SOURCE_DATE_EPOCH
       ? new Date(Number(process.env.SOURCE_DATE_EPOCH) * 1000).toISOString()
       : new Date().toISOString());
-const manifest = {
+const metadata = {
   schema_version: SCHEMA_VERSION,
   game_id: GAME_ID,
   game_name_i18n: GAME_NAME_I18N,
+  locales,
+  base_uri: './',
   updated_at: updatedAt,
   shards: [shardEntry],
 };
-const manifestText = stableJson(manifest);
-
 const targets = [
-  { rel: SHARD_REL, text: shardText },
-  { rel: MANIFEST_REL, text: manifestText },
+  ...contentTargets,
+  { rel: MANIFEST_REL, text: stableJson(metadata) },
 ];
 
 if (checkOnly) {
@@ -202,22 +232,23 @@ if (checkOnly) {
     const abs = path.join(repoRoot, rel);
     return !fs.existsSync(abs) || fs.readFileSync(abs, 'utf8') !== text;
   });
-  if (stale.length) {
-    console.error('Stale generated files: ' + stale.map((x) => x.rel).join(', '));
+  const staleReasons = stale.map((x) => x.rel).concat(staleItemFiles.map((rel) => `${rel}（旧条目）`));
+  if (staleReasons.length) {
+    console.error('Stale generated files: ' + staleReasons.slice(0, 20).join(', ') + (staleReasons.length > 20 ? `, … ${staleReasons.length} total` : ''));
     process.exit(1);
   }
-  console.log(`OK: ${MANIFEST_REL} and ${SHARD_REL} are up to date (${shard.count} character resources, ${Object.keys(shard.items[0].name_i18n).length} locales).`);
+  console.log(`OK: ${MANIFEST_REL}, ${SHARD_REL} and ${expectedItemFiles.size} item files are up to date (${shard.count} character resources, ${locales.length} locales).`);
   process.exit(0);
 }
 
+let wrote = 0;
 for (const { rel, text } of targets) {
   const abs = path.join(repoRoot, rel);
   fs.mkdirSync(path.dirname(abs), { recursive: true });
   if (!fs.existsSync(abs) || fs.readFileSync(abs, 'utf8') !== text) {
     fs.writeFileSync(abs, text, 'utf8');
-    console.log('wrote ' + rel);
-  } else {
-    console.log('unchanged ' + rel);
+    wrote += 1;
   }
 }
-console.log(`${shard.count} character resources, ${Object.keys(shard.items[0].name_i18n).length} locales; manifest updated_at=${manifest.updated_at}`);
+for (const rel of staleItemFiles) fs.unlinkSync(path.join(repoRoot, rel));
+console.log(`wrote ${wrote} files (${details.length} items, 1 shard, 1 metadata); ${shard.count} character resources, ${locales.length} locales; removed ${staleItemFiles.length} stale item files; metadata updated_at=${updatedAt}`);

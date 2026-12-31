@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0005_chen",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Chen Qianyu",
+    "zh-CN": "陈千语",
+    "de-DE": "Chen Qianyu",
+    "en-US": "Chen Qianyu",
+    "fr-FR": "Chen Qianyu",
+    "id-ID": "Chen Qianyu",
+    "it-IT": "Chen Qianyu",
+    "ja-JP": "チェン・センユー",
+    "ko-KR": "진천우",
+    "es-MX": "Chen Qianyu",
+    "ru-RU": "Чэнь Цяньюй",
+    "zh-TW": "陳千語",
+    "th-TH": "เฉิน​ เชียน​ยู",
+    "vi-VN": "Chen Qianyu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0005_chen.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0005_chen.png"
+  }
+}

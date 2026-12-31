@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0017_yvonne",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Yvonne",
+    "zh-CN": "伊冯",
+    "de-DE": "Yvonne",
+    "en-US": "Yvonne",
+    "fr-FR": "Yvonne",
+    "id-ID": "Yvonne",
+    "it-IT": "Yvonne",
+    "ja-JP": "イヴォンヌ",
+    "ko-KR": "이본",
+    "es-MX": "Yvonne",
+    "ru-RU": "Ивонна",
+    "zh-TW": "伊馮",
+    "th-TH": "อี​วอน",
+    "vi-VN": "Yvonne"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0017_yvonne.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0017_yvonne.png"
+  }
+}

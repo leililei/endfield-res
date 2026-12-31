@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0004_pelica",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Perlica",
+    "zh-CN": "佩丽卡",
+    "de-DE": "Perlica",
+    "en-US": "Perlica",
+    "fr-FR": "Perlica",
+    "id-ID": "Perlica",
+    "it-IT": "Perlica",
+    "ja-JP": "ペリカ",
+    "ko-KR": "펠리카",
+    "es-MX": "Perlica",
+    "ru-RU": "Перлика",
+    "zh-TW": "佩麗卡",
+    "th-TH": "เพอ​ริ​กา",
+    "vi-VN": "Perlica"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0004_pelica.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png"
+  }
+}

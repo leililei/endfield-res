@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "id": "chr_0029_pograni",
+  "links": [],
+  "name_i18n": {
+    "pt-BR": "Pogranichnik",
+    "zh-CN": "骏卫",
+    "de-DE": "Pogranichnik",
+    "en-US": "Pogranichnik",
+    "fr-FR": "Pogranichnik",
+    "id-ID": "Pogranichnik",
+    "it-IT": "Pogranichnik",
+    "ja-JP": "ポグラニチニク",
+    "ko-KR": "포그라니치니크",
+    "es-MX": "Pogranichnik",
+    "ru-RU": "Пограничник",
+    "zh-TW": "駿衛",
+    "th-TH": "Pogranichnik",
+    "vi-VN": "Pogranichnik"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0029_pograni.png",
+    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0029_pograni.png"
+  }
+}
