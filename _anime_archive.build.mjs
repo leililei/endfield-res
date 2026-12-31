@@ -31,7 +31,7 @@ const PORTRAIT_DIR = `${SPRITES_DIR}/characterportrait`;
 const SHARD_DIR = '_anime_archive';
 const SHARD_REL = `${SHARD_DIR}/${CATEGORY}/_index.json`;
 const MANIFEST_REL = '_anime_archive.manifest.json';
-const itemRel = (id) => `${CATEGORY}/${id}.json`;
+const itemRel = (id) => `${SHARD_DIR}/${CATEGORY}/${id}.json`;
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 // The character thumbnail is the 152x212 charicon variant.
 const CHARICON_DIR = `${SPRITES_DIR}/charicon`;
@@ -94,7 +94,7 @@ function listJsonFiles(relativeDir) {
   const dir = path.join(repoRoot, relativeDir);
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir, { withFileTypes: true })
-    .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.json') && entry.name !== '_index.json')
     .map((entry) => `${relativeDir}/${entry.name}`);
 }
 
@@ -186,7 +186,6 @@ try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catc
 const shardEntry = {
   category: CATEGORY,
   category_name_i18n: CATEGORY_NAME_I18N,
-  uri: SHARD_REL,
   count: shard.count,
 };
 const manifestWithoutTime = {
@@ -200,7 +199,7 @@ const manifestWithoutTime = {
 const oldWithoutTime = oldManifest
   ? (({ updated_at, ...rest }) => rest)(oldManifest)
   : null;
-const staleItemFiles = listJsonFiles(CATEGORY).filter((rel) => !expectedItemFiles.has(rel));
+const staleItemFiles = listJsonFiles(`${SHARD_DIR}/${CATEGORY}`).filter((rel) => !expectedItemFiles.has(rel));
 const contentUnchanged = staleItemFiles.length === 0 && contentTargets.every(({ rel, text }) =>
   fs.existsSync(path.join(repoRoot, rel)) &&
   fs.readFileSync(path.join(repoRoot, rel), 'utf8') === text);
