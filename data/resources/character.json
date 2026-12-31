@@ -1,0 +1,973 @@
+{
+  "schema_version": 1,
+  "game_id": "arknights-endfield",
+  "category": "character",
+  "category_name_i18n": {
+    "zh-CN": "角色"
+  },
+  "count": 37,
+  "items": [
+    {
+      "id": "chr_0002_endminm",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Endministrator",
+        "zh-CN": "管理员",
+        "de-DE": "Endministrator",
+        "en-US": "Endministrator",
+        "fr-FR": "Endministrator",
+        "id-ID": "Endministrator",
+        "it-IT": "Endministrator",
+        "ja-JP": "管理人",
+        "ko-KR": "관리자",
+        "es-MX": "Endministrator",
+        "ru-RU": "Эндминистратор",
+        "zh-TW": "管理員",
+        "th-TH": "Endministrator",
+        "vi-VN": "Endministrator"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0002_endminm.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0002_endminm.png"
+      }
+    },
+    {
+      "id": "chr_0003_endminf",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Endministrator",
+        "zh-CN": "管理员",
+        "de-DE": "Endministrator",
+        "en-US": "Endministrator",
+        "fr-FR": "Endministrator",
+        "id-ID": "Endministrator",
+        "it-IT": "Endministrator",
+        "ja-JP": "管理人",
+        "ko-KR": "관리자",
+        "es-MX": "Endministrator",
+        "ru-RU": "Эндминистратор",
+        "zh-TW": "管理員",
+        "th-TH": "Endministrator",
+        "vi-VN": "Endministrator"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0003_endminf.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0003_endminf.png"
+      }
+    },
+    {
+      "id": "chr_0004_pelica",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Perlica",
+        "zh-CN": "佩丽卡",
+        "de-DE": "Perlica",
+        "en-US": "Perlica",
+        "fr-FR": "Perlica",
+        "id-ID": "Perlica",
+        "it-IT": "Perlica",
+        "ja-JP": "ペリカ",
+        "ko-KR": "펠리카",
+        "es-MX": "Perlica",
+        "ru-RU": "Перлика",
+        "zh-TW": "佩麗卡",
+        "th-TH": "เพอ​ริ​กา",
+        "vi-VN": "Perlica"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0004_pelica.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png"
+      }
+    },
+    {
+      "id": "chr_0005_chen",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Chen Qianyu",
+        "zh-CN": "陈千语",
+        "de-DE": "Chen Qianyu",
+        "en-US": "Chen Qianyu",
+        "fr-FR": "Chen Qianyu",
+        "id-ID": "Chen Qianyu",
+        "it-IT": "Chen Qianyu",
+        "ja-JP": "チェン・センユー",
+        "ko-KR": "진천우",
+        "es-MX": "Chen Qianyu",
+        "ru-RU": "Чэнь Цяньюй",
+        "zh-TW": "陳千語",
+        "th-TH": "เฉิน​ เชียน​ยู",
+        "vi-VN": "Chen Qianyu"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0005_chen.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0005_chen.png"
+      }
+    },
+    {
+      "id": "chr_0006_wolfgd",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Wulfgard",
+        "zh-CN": "狼卫",
+        "de-DE": "Wulfgard",
+        "en-US": "Wulfgard",
+        "fr-FR": "Wulfgard",
+        "id-ID": "Wulfgard",
+        "it-IT": "Wulfgard",
+        "ja-JP": "ウルフガード",
+        "ko-KR": "울프가드",
+        "es-MX": "Wulfgard",
+        "ru-RU": "Вулфгард",
+        "zh-TW": "狼衛",
+        "th-TH": "วู​ล์​ฟ​การ์ด",
+        "vi-VN": "Wulfgard"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0006_wolfgd.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0006_wolfgd.png"
+      }
+    },
+    {
+      "id": "chr_0007_ikut",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Arclight",
+        "zh-CN": "弧光",
+        "de-DE": "Arclight",
+        "en-US": "Arclight",
+        "fr-FR": "Arclight",
+        "id-ID": "Arclight",
+        "it-IT": "Arclight",
+        "ja-JP": "アークライト",
+        "ko-KR": "아크라이트",
+        "es-MX": "Arclight",
+        "ru-RU": "Арклайт",
+        "zh-TW": "弧光",
+        "th-TH": "อาร์ค​ไลท์",
+        "vi-VN": "Arclight"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0007_ikut.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png"
+      }
+    },
+    {
+      "id": "chr_0009_azrila",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Ember",
+        "zh-CN": "余烬",
+        "de-DE": "Ember",
+        "en-US": "Ember",
+        "fr-FR": "Ember",
+        "id-ID": "Ember",
+        "it-IT": "Ember",
+        "ja-JP": "エンバー",
+        "ko-KR": "엠버",
+        "es-MX": "Ember",
+        "ru-RU": "Эмбер",
+        "zh-TW": "餘燼",
+        "th-TH": "เอ็ม​เบอร์",
+        "vi-VN": "Ember"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0009_azrila.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0009_azrila.png"
+      }
+    },
+    {
+      "id": "chr_0011_seraph",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Xaihi",
+        "zh-CN": "赛希",
+        "de-DE": "Xaihi",
+        "en-US": "Xaihi",
+        "fr-FR": "Xaihi",
+        "id-ID": "Xaihi",
+        "it-IT": "Xaihi",
+        "ja-JP": "ザイヒ",
+        "ko-KR": "자이히",
+        "es-MX": "Xaihi",
+        "ru-RU": "Сайхи",
+        "zh-TW": "賽希",
+        "th-TH": "ไซ​ฮี",
+        "vi-VN": "Xaihi"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0011_seraph.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0011_seraph.png"
+      }
+    },
+    {
+      "id": "chr_0012_avywen",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Avywenna",
+        "zh-CN": "艾维文娜",
+        "de-DE": "Avywenna",
+        "en-US": "Avywenna",
+        "fr-FR": "Avywenna",
+        "id-ID": "Avywenna",
+        "it-IT": "Avywenna",
+        "ja-JP": "アイビーエナ",
+        "ko-KR": "아비웨나",
+        "es-MX": "Avywenna",
+        "ru-RU": "Авивенна",
+        "zh-TW": "艾維文娜",
+        "th-TH": "เอ​วิ​เวน​นา",
+        "vi-VN": "Avywenna"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0012_avywen.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0012_avywen.png"
+      }
+    },
+    {
+      "id": "chr_0013_aglina",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Gilberta",
+        "zh-CN": "洁尔佩塔",
+        "de-DE": "Gilberta",
+        "en-US": "Gilberta",
+        "fr-FR": "Gilberta",
+        "id-ID": "Gilberta",
+        "it-IT": "Gilberta",
+        "ja-JP": "ギルベルタ",
+        "ko-KR": "질베르타",
+        "es-MX": "Gilberta",
+        "ru-RU": "Гилберта",
+        "zh-TW": "潔爾佩塔",
+        "th-TH": "กิล​เบอร์​ตา",
+        "vi-VN": "Gilberta"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0013_aglina.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png"
+      }
+    },
+    {
+      "id": "chr_0014_aurora",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Snowshine",
+        "zh-CN": "昼雪",
+        "de-DE": "Snowshine",
+        "en-US": "Snowshine",
+        "fr-FR": "Snowshine",
+        "id-ID": "Snowshine",
+        "it-IT": "Snowshine",
+        "ja-JP": "スノーシャイン",
+        "ko-KR": "스노우샤인",
+        "es-MX": "Snowshine",
+        "ru-RU": "Светоснежка",
+        "zh-TW": "晝雪",
+        "th-TH": "ส​โน​ว์​ไชน์",
+        "vi-VN": "Snowshine"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0014_aurora.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0014_aurora.png"
+      }
+    },
+    {
+      "id": "chr_0015_lifeng",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Lifeng",
+        "zh-CN": "黎风",
+        "de-DE": "Lifeng",
+        "en-US": "Lifeng",
+        "fr-FR": "Lifeng",
+        "id-ID": "Lifeng",
+        "it-IT": "Lifeng",
+        "ja-JP": "リーフォン",
+        "ko-KR": "여풍",
+        "es-MX": "Lifeng",
+        "ru-RU": "Лифэн",
+        "zh-TW": "黎風",
+        "th-TH": "หลี​เ​ฟิง",
+        "vi-VN": "Lifeng"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0015_lifeng.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0015_lifeng.png"
+      }
+    },
+    {
+      "id": "chr_0016_laevat",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Laevatain",
+        "zh-CN": "莱万汀",
+        "de-DE": "Laevatain",
+        "en-US": "Laevatain",
+        "fr-FR": "Laevatain",
+        "id-ID": "Laevatain",
+        "it-IT": "Laevatain",
+        "ja-JP": "レーヴァテイン",
+        "ko-KR": "레바테인",
+        "es-MX": "Laevatain",
+        "ru-RU": "Лэватейн",
+        "zh-TW": "萊萬汀",
+        "th-TH": "ลาวา​เทน",
+        "vi-VN": "Laevatain"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0016_laevat.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0016_laevat.png"
+      }
+    },
+    {
+      "id": "chr_0017_yvonne",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Yvonne",
+        "zh-CN": "伊冯",
+        "de-DE": "Yvonne",
+        "en-US": "Yvonne",
+        "fr-FR": "Yvonne",
+        "id-ID": "Yvonne",
+        "it-IT": "Yvonne",
+        "ja-JP": "イヴォンヌ",
+        "ko-KR": "이본",
+        "es-MX": "Yvonne",
+        "ru-RU": "Ивонна",
+        "zh-TW": "伊馮",
+        "th-TH": "อี​วอน",
+        "vi-VN": "Yvonne"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0017_yvonne.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0017_yvonne.png"
+      }
+    },
+    {
+      "id": "chr_0018_dapan",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Da Pan",
+        "zh-CN": "大潘",
+        "de-DE": "Da Pan",
+        "en-US": "Da Pan",
+        "fr-FR": "Da Pan",
+        "id-ID": "Da Pan",
+        "it-IT": "Da Pan",
+        "ja-JP": "ダパン",
+        "ko-KR": "판",
+        "es-MX": "Da pan",
+        "ru-RU": "Да Пан",
+        "zh-TW": "大潘",
+        "th-TH": "ต้า​ปัน",
+        "vi-VN": "Da Pan"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0018_dapan.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0018_dapan.png"
+      }
+    },
+    {
+      "id": "chr_0019_karin",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Akekuri",
+        "zh-CN": "秋栗",
+        "de-DE": "Akekuri",
+        "en-US": "Akekuri",
+        "fr-FR": "Akekuri",
+        "id-ID": "Akekuri",
+        "it-IT": "Akekuri",
+        "ja-JP": "アケクリ",
+        "ko-KR": "아케쿠리",
+        "es-MX": "Akekuri",
+        "ru-RU": "Акэкури",
+        "zh-TW": "秋栗",
+        "th-TH": "อา​เค​คู​ริ",
+        "vi-VN": "Akekuri"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0019_karin.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png"
+      }
+    },
+    {
+      "id": "chr_0020_meurs",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Catcher",
+        "zh-CN": "卡契尔",
+        "de-DE": "Catcher",
+        "en-US": "Catcher",
+        "fr-FR": "Catcher",
+        "id-ID": "Catcher",
+        "it-IT": "Catcher",
+        "ja-JP": "キャッチャー",
+        "ko-KR": "카치르",
+        "es-MX": "Catcher",
+        "ru-RU": "Кэтчер",
+        "zh-TW": "卡契爾",
+        "th-TH": "แคท​เชอร์",
+        "vi-VN": "Catcher"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0020_meurs.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png"
+      }
+    },
+    {
+      "id": "chr_0021_whiten",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Estella",
+        "zh-CN": "埃特拉",
+        "de-DE": "Estella",
+        "en-US": "Estella",
+        "fr-FR": "Estella",
+        "id-ID": "Estella",
+        "it-IT": "Estella",
+        "ja-JP": "エステーラ",
+        "ko-KR": "에스텔라",
+        "es-MX": "Estella",
+        "ru-RU": "Эстелла",
+        "zh-TW": "埃特拉",
+        "th-TH": "เอส​เต​ญ่า",
+        "vi-VN": "Estella"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0021_whiten.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png"
+      }
+    },
+    {
+      "id": "chr_0022_bounda",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Fluorite",
+        "zh-CN": "萤石",
+        "de-DE": "Fluorite",
+        "en-US": "Fluorite",
+        "fr-FR": "Fluorite",
+        "id-ID": "Fluorite",
+        "it-IT": "Fluorite",
+        "ja-JP": "フローライト",
+        "ko-KR": "플루라이트",
+        "es-MX": "Fluorite",
+        "ru-RU": "Флюорит",
+        "zh-TW": "螢石",
+        "th-TH": "ฟลู​โอ​ไรต์",
+        "vi-VN": "Fluorite"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0022_bounda.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png"
+      }
+    },
+    {
+      "id": "chr_0023_antal",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Antal",
+        "zh-CN": "安塔尔",
+        "de-DE": "Antal",
+        "en-US": "Antal",
+        "fr-FR": "Antal",
+        "id-ID": "Antal",
+        "it-IT": "Antal",
+        "ja-JP": "アンタル",
+        "ko-KR": "안탈",
+        "es-MX": "Antal",
+        "ru-RU": "Антал",
+        "zh-TW": "安塔爾",
+        "th-TH": "แอน​ทาล",
+        "vi-VN": "Antal"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0023_antal.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0023_antal.png"
+      }
+    },
+    {
+      "id": "chr_0024_deepfin",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Alesh",
+        "zh-CN": "阿列什",
+        "de-DE": "Alesh",
+        "en-US": "Alesh",
+        "fr-FR": "Alesh",
+        "id-ID": "Alesh",
+        "it-IT": "Alesh",
+        "ja-JP": "アレッシュ",
+        "ko-KR": "알레쉬",
+        "es-MX": "Alesh",
+        "ru-RU": "Алеш",
+        "zh-TW": "阿列什",
+        "th-TH": "อา​เลช",
+        "vi-VN": "Alesh"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0024_deepfin.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0024_deepfin.png"
+      }
+    },
+    {
+      "id": "chr_0025_ardelia",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Ardelia",
+        "zh-CN": "艾尔黛拉",
+        "de-DE": "Ardelia",
+        "en-US": "Ardelia",
+        "fr-FR": "Ardelia",
+        "id-ID": "Ardelia",
+        "it-IT": "Ardelia",
+        "ja-JP": "アルデリア",
+        "ko-KR": "아델리아",
+        "es-MX": "Ardelia",
+        "ru-RU": "Арделия",
+        "zh-TW": "艾爾黛拉",
+        "th-TH": "อาร์​เด​เลีย",
+        "vi-VN": "Ardelia"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0025_ardelia.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0025_ardelia.png"
+      }
+    },
+    {
+      "id": "chr_0026_lastrite",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Last Rite",
+        "zh-CN": "别礼",
+        "de-DE": "Last Rite",
+        "en-US": "Last Rite",
+        "fr-FR": "Last Rite",
+        "id-ID": "Last Rite",
+        "it-IT": "Last Rite",
+        "ja-JP": "ラストライト",
+        "ko-KR": "라스트 라이트",
+        "es-MX": "Last Rite",
+        "ru-RU": "Панихида",
+        "zh-TW": "別禮",
+        "th-TH": "ลาส​ท์​ไรท์",
+        "vi-VN": "Last Rite"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0026_lastrite.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0026_lastrite.png"
+      }
+    },
+    {
+      "id": "chr_0027_tangtang",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Tangtang",
+        "zh-CN": "汤汤",
+        "de-DE": "Tangtang",
+        "en-US": "Tangtang",
+        "fr-FR": "Tangtang",
+        "id-ID": "Tangtang",
+        "it-IT": "Tangtang",
+        "ja-JP": "タンタン",
+        "ko-KR": "탕탕",
+        "es-MX": "Tangtang",
+        "ru-RU": "Тантан",
+        "zh-TW": "湯湯",
+        "th-TH": "ถัง​ถัง",
+        "vi-VN": "Tangtang"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0027_tangtang.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0027_tangtang.png"
+      }
+    },
+    {
+      "id": "chr_0028_wulfa",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Rossi",
+        "zh-CN": "洛茜",
+        "de-DE": "Rossi",
+        "en-US": "Rossi",
+        "fr-FR": "Rossi",
+        "id-ID": "Rossi",
+        "it-IT": "Rossi",
+        "ja-JP": "ロッシ",
+        "ko-KR": "로시",
+        "es-MX": "Rossi",
+        "ru-RU": "Росси",
+        "zh-TW": "洛西",
+        "th-TH": "รอส​ซี",
+        "vi-VN": "Rossi"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0028_wulfa.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0028_wulfa.png"
+      }
+    },
+    {
+      "id": "chr_0029_pograni",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Pogranichnik",
+        "zh-CN": "骏卫",
+        "de-DE": "Pogranichnik",
+        "en-US": "Pogranichnik",
+        "fr-FR": "Pogranichnik",
+        "id-ID": "Pogranichnik",
+        "it-IT": "Pogranichnik",
+        "ja-JP": "ポグラニチニク",
+        "ko-KR": "포그라니치니크",
+        "es-MX": "Pogranichnik",
+        "ru-RU": "Пограничник",
+        "zh-TW": "駿衛",
+        "th-TH": "Pogranichnik",
+        "vi-VN": "Pogranichnik"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0029_pograni.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0029_pograni.png"
+      }
+    },
+    {
+      "id": "chr_0030_zhuangfy",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Zhuang Fangyi",
+        "zh-CN": "庄方宜",
+        "de-DE": "Zhuang Fangyi",
+        "en-US": "Zhuang Fangyi",
+        "fr-FR": "Zhuang Fangyi",
+        "id-ID": "Zhuang Fangyi",
+        "it-IT": "Zhuang Fangyi",
+        "ja-JP": "ゾアン・ファンイ",
+        "ko-KR": "장방이",
+        "es-MX": "Zhuang Fangyi",
+        "ru-RU": "Чжуан Фанъи",
+        "zh-TW": "莊方宜",
+        "th-TH": "จวง​ฟาง​อี้",
+        "vi-VN": "Zhuang Fangyi"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0030_zhuangfy.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0030_zhuangfy.png"
+      }
+    },
+    {
+      "id": "chr_0031_mifu",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Mi Fu",
+        "zh-CN": "弭弗",
+        "de-DE": "Mi Fu",
+        "en-US": "Mi Fu",
+        "fr-FR": "Mi Fu",
+        "id-ID": "Mi Fu",
+        "it-IT": "Mi Fu",
+        "ja-JP": "ミ・フ",
+        "ko-KR": "미브",
+        "es-MX": "Mi Fu",
+        "ru-RU": "Ми Фу",
+        "zh-TW": "弭弗",
+        "th-TH": "หมี่​ฟู่",
+        "vi-VN": "Mi Fu"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0031_mifu.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0031_mifu.png"
+      }
+    },
+    {
+      "id": "chr_0032_lizhiyan",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Arcane",
+        "zh-CN": "诀",
+        "de-DE": "Arkan",
+        "en-US": "Arcane",
+        "fr-FR": "Arcane",
+        "id-ID": "Arcane",
+        "it-IT": "Arcana",
+        "ja-JP": "オクギ",
+        "ko-KR": "결",
+        "es-MX": "Arcane",
+        "ru-RU": "Премудрость",
+        "zh-TW": "訣",
+        "th-TH": "ปริศนา",
+        "vi-VN": "Arcane"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0032_lizhiyan.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png"
+      }
+    },
+    {
+      "id": "chr_0033_camille",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Camille",
+        "zh-CN": "卡缪",
+        "de-DE": "Camille",
+        "en-US": "Camille",
+        "fr-FR": "Camille",
+        "id-ID": "Camille",
+        "it-IT": "Camille",
+        "ja-JP": "カミーユ",
+        "ko-KR": "카뮤",
+        "es-MX": "Camille",
+        "ru-RU": "Камиль",
+        "zh-TW": "卡繆",
+        "th-TH": "คา​มิลล์",
+        "vi-VN": "Camille"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0033_camille.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0033_camille.png"
+      }
+    },
+    {
+      "id": "chr_0034_typhoea",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Typhoeus",
+        "zh-CN": "提弗洛斯",
+        "de-DE": "Typhoeus",
+        "en-US": "Typhoeus",
+        "fr-FR": "Typhoeus",
+        "id-ID": "Typhoeus",
+        "it-IT": "Typhoeus",
+        "ja-JP": "ティフォロス",
+        "ko-KR": "티프로스",
+        "es-MX": "Typhoeus",
+        "ru-RU": "Тифея",
+        "zh-TW": "提弗洛斯",
+        "th-TH": "ไท​ฟี​อุส",
+        "vi-VN": "Typhoeus"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0034_typhoea.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0034_typhoea.png"
+      }
+    },
+    {
+      "id": "chr_0035_liino",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Liino",
+        "zh-CN": "梨诺",
+        "de-DE": "Liino",
+        "en-US": "Liino",
+        "fr-FR": "Liino",
+        "id-ID": "Liino",
+        "it-IT": "Liino",
+        "ja-JP": "リーノ",
+        "ko-KR": "리노",
+        "es-MX": "Liino",
+        "ru-RU": "Лиино",
+        "zh-TW": "梨諾",
+        "th-TH": "หลี​นั่​ว",
+        "vi-VN": "Liino"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0035_liino.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0035_liino.png"
+      }
+    },
+    {
+      "id": "chr_0036_jsspsi",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Si",
+        "zh-CN": "祀",
+        "de-DE": "Si",
+        "en-US": "Si",
+        "fr-FR": "Si",
+        "id-ID": "Si",
+        "it-IT": "Si",
+        "ja-JP": "スー",
+        "ko-KR": "사",
+        "es-MX": "Si",
+        "ru-RU": "Си",
+        "zh-TW": "祀",
+        "th-TH": "ซือ",
+        "vi-VN": "Si"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0036_jsspsi.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0036_jsspsi.png"
+      }
+    },
+    {
+      "id": "chr_0037_minghe",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Argent Flow",
+        "zh-CN": "明河",
+        "de-DE": "Silberfluss",
+        "en-US": "Argent Flow",
+        "fr-FR": "Flux d'argent",
+        "id-ID": "Argent Flow",
+        "it-IT": "Flusso argentato",
+        "ja-JP": "ミンホ",
+        "ko-KR": "명하",
+        "es-MX": "Argent Flow",
+        "ru-RU": "Серебристый Поток",
+        "zh-TW": "明河",
+        "th-TH": "อาร์​เจน​ท์​ โฟลว์",
+        "vi-VN": "Argent Flow"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0037_minghe.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0037_minghe.png"
+      }
+    },
+    {
+      "id": "chr_0038_purrche",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Purrchena",
+        "zh-CN": "噗切娜",
+        "de-DE": "Purrchena",
+        "en-US": "Purrchena",
+        "fr-FR": "Purrchena",
+        "id-ID": "Purrchena",
+        "it-IT": "Purrchena",
+        "ja-JP": "プチエナ",
+        "ko-KR": "푸치나",
+        "es-MX": "Purrchena",
+        "ru-RU": "Муррчена",
+        "zh-TW": "噗切娜",
+        "th-TH": "เพอร์​ซี​น่า",
+        "vi-VN": "Purrchena"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0038_purrche.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0038_purrche.png"
+      }
+    },
+    {
+      "id": "chr_0039_mimino",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Mimino",
+        "zh-CN": "米米诺",
+        "de-DE": "Mimino",
+        "en-US": "Mimino",
+        "fr-FR": "Mimino",
+        "id-ID": "Mimino",
+        "it-IT": "Mimino",
+        "ja-JP": "ミミノ",
+        "ko-KR": "미미노",
+        "es-MX": "Mimino",
+        "ru-RU": "Мимино",
+        "zh-TW": "米米諾",
+        "th-TH": "มิ​มิ​โน",
+        "vi-VN": "Mimino"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0039_mimino.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0039_mimino.png"
+      }
+    },
+    {
+      "id": "chr_0040_sweetpie",
+      "category": "character",
+      "links": [],
+      "name_i18n": {
+        "pt-BR": "Kay",
+        "zh-CN": "小刻",
+        "de-DE": "Kay",
+        "en-US": "Kay",
+        "fr-FR": "Kay",
+        "id-ID": "Kay",
+        "it-IT": "Kay",
+        "ja-JP": "ケーちゃん",
+        "ko-KR": "케르",
+        "es-MX": "Kay",
+        "ru-RU": "Кей",
+        "zh-TW": "小刻",
+        "th-TH": "เค​ย์",
+        "vi-VN": "Kay"
+      },
+      "asset": {
+        "type": "image",
+        "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0040_sweetpie.png",
+        "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0040_sweetpie.png"
+      }
+    }
+  ]
+}
