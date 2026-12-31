@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
-  "category": "character",
   "id": "chr_0022_bounda",
   "links": [],
   "name_i18n": {
@@ -20,10 +17,12 @@
     "th-TH": "ฟลู​โอ​ไรต์",
     "vi-VN": "Fluorite"
   },
-  "asset": {
-    "type": "image",
-    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0022_bounda.png",
-    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0022_bounda.png",
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png"
+    }
+  ],
   "attributes": {}
 }

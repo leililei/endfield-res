@@ -39,17 +39,19 @@
 - 角色名称：`table/CharacterTable.json` + `table/I18nTextTable_*.json`（全部 14 个语言表）
 - 未进入主角色表的 `chr_0039_mimino`（米米诺）：`table/ForesightCharGrowthTable.json`
 
-`image` 资源的结构如下：
+条目详情的 `asset` 是数组，首项固定为 `image` 资源：
 
 ```json
-"asset": {
-  "type": "image",
-  "uri": "assets/.../characterportrait/chr_0004_pelica.png",
-  "thumbnail_uri": "assets/.../charicon/icon_chr_0004_pelica.png"
-}
+"asset": [
+  {
+    "type": "image",
+    "uri": "assets/.../characterportrait/chr_0004_pelica.png",
+    "thumbnail_uri": "assets/.../charicon/icon_chr_0004_pelica.png"
+  }
+]
 ```
 
-缩略图使用 `charicon`（152×212）这一套头像，字段名为 `asset.thumbnail_uri`。其余五套
+缩略图使用 `charicon`（152×212）这一套头像，字段名为 `asset[0].thumbnail_uri`。其余五套
 小图仍保留在仓库的原始资源目录中，但当前不写入角色分片。
 
 角色的 `name_i18n` 会读取 `table/I18nTextTable_*.json` 的全部语言表，当前有 14 个表就填
@@ -65,5 +67,7 @@ node _anime_archive.build.mjs --check
 ```
 
 第一条命令更新元数据、角色分片与逐条详情；`--check` 只校验文件是否最新，不写入，可用于 CI。
-`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，分片带有 `category`、`category_name_i18n`，条目摘要带 `attributes`；分片与条目固定从 `_anime_archive/` 下按约定路径加载。
+生成结果遵循 Anime Archive Manifest v1：根元数据只含 `game_name_i18n`、`locales`、`base_uri`、`shards`；
+分片带有 `category`、`category_name_i18n`、`items`，条目摘要带 `thumbnail_uri` 与 `attributes`；
+逐条详情带 `id`、`links`、`name_i18n`、`asset`、`attributes`。分片与条目固定从 `_anime_archive/` 下按约定路径加载。
 根目录的 `.nojekyll` 让 GitHub Pages 原样发布这些静态文件。

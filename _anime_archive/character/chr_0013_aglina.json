@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
-  "category": "character",
   "id": "chr_0013_aglina",
   "links": [],
   "name_i18n": {
@@ -20,10 +17,12 @@
     "th-TH": "กิล​เบอร์​ตา",
     "vi-VN": "Gilberta"
   },
-  "asset": {
-    "type": "image",
-    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0013_aglina.png",
-    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0013_aglina.png",
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png"
+    }
+  ],
   "attributes": {}
 }

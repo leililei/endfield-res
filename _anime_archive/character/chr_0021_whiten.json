@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
-  "category": "character",
   "id": "chr_0021_whiten",
   "links": [],
   "name_i18n": {
@@ -20,10 +17,12 @@
     "th-TH": "เอส​เต​ญ่า",
     "vi-VN": "Estella"
   },
-  "asset": {
-    "type": "image",
-    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0021_whiten.png",
-    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0021_whiten.png",
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png"
+    }
+  ],
   "attributes": {}
 }

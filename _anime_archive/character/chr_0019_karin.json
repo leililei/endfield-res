@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
-  "category": "character",
   "id": "chr_0019_karin",
   "links": [],
   "name_i18n": {
@@ -20,10 +17,12 @@
     "th-TH": "อา​เค​คู​ริ",
     "vi-VN": "Akekuri"
   },
-  "asset": {
-    "type": "image",
-    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0019_karin.png",
-    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0019_karin.png",
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png"
+    }
+  ],
   "attributes": {}
 }

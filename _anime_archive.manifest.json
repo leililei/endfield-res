@@ -1,6 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
   "game_name_i18n": {
     "zh-CN": "明日方舟：终末地",
     "en-US": "Arknights: Endfield"
@@ -22,7 +20,6 @@
     "vi-VN"
   ],
   "base_uri": "./",
-  "updated_at": "2026-12-31T03:20:12.178Z",
   "shards": [
     {
       "category": "character",

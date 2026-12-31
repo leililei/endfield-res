@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "arknights-endfield",
-  "category": "character",
   "id": "chr_0007_ikut",
   "links": [],
   "name_i18n": {
@@ -20,10 +17,12 @@
     "th-TH": "อาร์ค​ไลท์",
     "vi-VN": "Arclight"
   },
-  "asset": {
-    "type": "image",
-    "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0007_ikut.png",
-    "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0007_ikut.png",
+      "thumbnail_uri": "assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png"
+    }
+  ],
   "attributes": {}
 }
